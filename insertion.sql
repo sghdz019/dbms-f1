@@ -14,7 +14,7 @@
 \copy LapTime          FROM 'data/laptime.csv'          WITH CSV HEADER
 \copy PitStop          FROM 'data/pitstop.csv'          WITH CSV HEADER
 
--- Sanity check: row count per table
+-- Check: row count per table
 SELECT 'Season' t, COUNT(*) FROM Season UNION ALL SELECT 'Circuit', COUNT(*) FROM Circuit
 UNION ALL SELECT 'Driver', COUNT(*) FROM Driver UNION ALL SELECT 'Constructor', COUNT(*) FROM Constructor
 UNION ALL SELECT 'Status', COUNT(*) FROM Status UNION ALL SELECT 'Race', COUNT(*) FROM Race

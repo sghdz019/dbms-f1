@@ -42,7 +42,6 @@ export DATABASE_URL="postgresql://USER:PASSWORD@localhost:5432/f1insight"     # 
 | `schema.sql` | `DROP`/`CREATE TABLE` for all 10 tables, with keys, foreign keys and `CHECK` constraints |
 | `insertion.sql` | Loads every table from `data/*.csv` with `\copy` (parents first), then prints row counts |
 | `data/*.csv` | The full database contents, one CSV per table (real FastF1 data) |
-| `queries.sql` | Extra indexes and the example questions from the proposal |
 | `app.py` | The Streamlit web application |
 | `requirements.txt` | Python packages for running the app |
 | `assets/drivers`, `assets/teams` | Driver photos and team logos used on the Drivers pages (the app falls back to initials if one is missing) |

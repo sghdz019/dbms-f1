@@ -18,6 +18,8 @@ psql f1insight -f schema.sql -f insertion.sql
 # 2. Install the app's Python packages (a virtual environment is recommended)
 python -m venv .venv && source .venv/bin/activate     # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
+# or use
+python -m pip install -r requirements.txt
 
 # 3. Run the app
 streamlit run app.py

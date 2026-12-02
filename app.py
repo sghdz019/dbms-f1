@@ -898,36 +898,7 @@ elif page == "Drivers":
 
     else:
 
-        search = st.text_input(
-            "Search drivers",
-            placeholder="Search by driver name or constructor..."
-        )
-
         filtered = directory.copy()
-
-        if search.strip():
-
-            mask = (
-                filtered["first_name"].str.contains(
-                    search,
-                    case=False,
-                    na=False
-                )
-                |
-                filtered["last_name"].str.contains(
-                    search,
-                    case=False,
-                    na=False
-                )
-                |
-                filtered["team"].str.contains(
-                    search,
-                    case=False,
-                    na=False
-                )
-            )
-
-            filtered = filtered[mask]
 
         st.markdown(
             f'<div class="section-kicker">'

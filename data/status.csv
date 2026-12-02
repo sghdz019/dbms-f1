@@ -1,0 +1,55 @@
+status_id,description
+1,Finished
+2,+1 Lap
+3,Wheel
+4,Engine
+5,Steering
+6,Brakes
+7,Puncture
+8,Electrical
+9,Collision damage
+10,Accident
+11,Collision
+12,+2 Laps
+13,+3 Laps
+14,Gearbox
+15,Oil leak
+16,Turbo
+17,Exhaust
+18,Fuel pressure
+19,Hydraulics
+20,Tyre
+21,Power Unit
+22,Retired
+23,Power loss
+24,Suspension
+25,Disqualified
+26,Mechanical
+27,Battery
+28,Overheating
+29,Damage
+30,Out of fuel
+31,Transmission
+32,Spun off
+33,Water pressure
+34,Withdrew
+35,Electronics
+36,+5 Laps
+37,Debris
+38,Radiator
+39,Illness
+40,Wheel nut
+41,Driveshaft
+42,Rear wing
+43,Cooling system
+44,Water pump
+45,Fuel leak
+46,Front wing
+47,Water leak
+48,Vibrations
+49,Fuel pump
+50,Undertray
+51,+6 Laps
+52,Differential
+53,Lapped
+54,Did not start
